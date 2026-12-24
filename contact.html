@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - Bhagyashree Hosamani | Get in Touch</title>
+  <meta name="description" content="Contact Bhagyashree Hosamani for inquiries, collaborations, or professional opportunities." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <span>Bhagyashree Hosamani</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills & Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="education.html">Education</a>
+      <a href="skills.html">Skills & Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html" class="active">Contact</a>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <h1 class="section-title">Get In Touch</h1>
+    <p class="section-subtitle">Feel free to reach out for professional inquiries, collaborations, or project discussions.</p>
+
+    <div class="grid-2" style="align-items: start; gap: 3rem;">
+      <!-- Contact Information & Social Links -->
+      <div class="card">
+        <h3 style="font-size: 1.35rem; margin-bottom: 1.5rem; color: #581c87;">Contact Information</h3>
+        
+        <div style="display: flex; flex-direction: column; gap: 1.25rem; margin-bottom: 2rem;">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div style="width: 45px; height: 45px; background: var(--soft-pink); color: #db2777; display: flex; align-items: center; justify-content: center; border-radius: 50%; font-size: 1.1rem; border: 1px solid #fbcfe8;">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div>
+              <div style="font-size: 0.85rem; color: #64748b; font-weight: 600;">Email Address</div>
+              <div style="color: #1e1b4b; font-weight: 600;">[Enter Email Address]</div>
+            </div>
+          </div>
+
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div style="width: 45px; height: 45px; background: var(--soft-pink); color: #db2777; display: flex; align-items: center; justify-content: center; border-radius: 50%; font-size: 1.1rem; border: 1px solid #fbcfe8;">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div>
+              <div style="font-size: 0.85rem; color: #64748b; font-weight: 600;">Phone Number</div>
+              <div style="color: #1e1b4b; font-weight: 600;">[Enter Phone Number]</div>
+            </div>
+          </div>
+
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div style="width: 45px; height: 45px; background: var(--soft-pink); color: #db2777; display: flex; align-items: center; justify-content: center; border-radius: 50%; font-size: 1.1rem; border: 1px solid #fbcfe8;">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <div style="font-size: 0.85rem; color: #64748b; font-weight: 600;">Location</div>
+              <div style="color: #1e1b4b; font-weight: 600;">Vijayapura, Karnataka, India</div>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="font-size: 1.25rem; margin-bottom: 1rem; color: #581c87;">Social Profiles</h3>
+        <div style="display: flex; gap: 1rem;">
+          <a href="https://github.com" target="_blank" rel="noopener" style="width: 45px; height: 45px; background: #f3e8ff; color: #581c87; display: flex; align-items: center; justify-content: center; border-radius: 50%; font-size: 1.2rem; text-decoration: none; transition: all 0.2s ease;">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" style="width: 45px; height: 45px; background: #f3e8ff; color: #581c87; display: flex; align-items: center; justify-content: center; border-radius: 50%; font-size: 1.2rem; text-decoration: none; transition: all 0.2s ease;">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <a href="https://twitter.com" target="_blank" rel="noopener" style="width: 45px; height: 45px; background: #f3e8ff; color: #581c87; display: flex; align-items: center; justify-content: center; border-radius: 50%; font-size: 1.2rem; text-decoration: none; transition: all 0.2s ease;">
+            <i class="fa-brands fa-twitter"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="card">
+        <h3 style="font-size: 1.35rem; margin-bottom: 1.5rem; color: #581c87;">Send a Message</h3>
+        
+        <div id="formSuccessMsg" class="form-success-msg"></div>
+
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="name">Your Name</label>
+            <input type="text" id="name" class="form-control" placeholder="Enter your full name" />
+            <div id="nameError" class="form-error"></div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="email">Email Address</label>
+            <input type="email" id="email" class="form-control" placeholder="Enter your email address" />
+            <div id="emailError" class="form-error"></div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="subject">Subject</label>
+            <input type="text" id="subject" class="form-control" placeholder="Enter subject" />
+            <div id="subjectError" class="form-error"></div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="message">Message</label>
+            <textarea id="message" class="form-control" placeholder="Write your message here..."></textarea>
+            <div id="messageError" class="form-error"></div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+        <p style="font-size: 0.8rem; color: #94a3b8; text-align: center; margin-top: 1rem;">Note: This is a static portfolio assignment. The contact form is validated using JavaScript and jQuery interactively and does not send emails.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div>
+        <h3>Bhagyashree Hosamani</h3>
+        <p>CSE Student, PESITM Shivamogga</p>
+        <p>BCSL504 Web Technology Lab Portfolio</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills & Projects</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Connect</h3>
+        <p><i class="fa-solid fa-envelope"></i> [Enter Email Address]</p>
+        <p><i class="fa-solid fa-phone"></i> [Enter Phone Number]</p>
+        <p><i class="fa-solid fa-location-dot"></i> Vijayapura, Karnataka, India</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="current-year"></span> Bhagyashree Hosamani. All rights reserved. BCSL504 Lab Assignment 1.
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
